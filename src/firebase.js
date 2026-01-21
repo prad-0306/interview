@@ -5,7 +5,7 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 const firebaseConfig = {
   apiKey: "AIzaSyC5EnJp-ZhwikAO-v_msp8y6cWe_UxmP0g",
   authDomain: "aura-9a79e.firebaseapp.com",
-  projectId: "aura-9a79e",git
+  projectId: "aura-9a79e",
   storageBucket: "aura-9a79e.firebasestorage.app",
   messagingSenderId: "997022297852",
   appId: "1:997022297852:web:51db98d49799fe096af179",
